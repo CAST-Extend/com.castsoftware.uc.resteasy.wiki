@@ -38,9 +38,15 @@ When your JEE application makes usage of JBoss REASTEasy client API. This extens
 
 This extension is compatible with following versions of JBoss RESTEasy :
 
-| RESTEasy version   | Supported | Comment |
-| -----------------|:---------:|:--------|
-| v1.0          |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
+| RESTEasy version | Date | Supported | Comment                                                                         |
+|:----------------:|:----:|:---------:|:--------------------------------------------------------------------------------|
+| v4.0             | 2017 |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | JAX-RS 2.1|
+| v3.6             | 2018 |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) |           |
+| v3.5             | 2018 |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) |           |
+| v3.1             | 2016 |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) |           |
+| v3.0             | 2013 |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) |           |
+| v2.0             | 2010 |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) |           |
+| v1.0             | 2009 |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) |           |
 
 
 <a name="aipcompatibility"></a>
@@ -55,7 +61,7 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 
 | CAST AIP release       | CSS2 & 3 | Oracle | Microsoft |
 | -----------------------|:----:|:------:|:--------: |
-| All supported releases |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)    | 
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Not Supported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png)   |    ![Not Supported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png)    | 
 
 <a name="configuration"></a>
 # Configuration instructions
@@ -96,7 +102,10 @@ Custom objects will be created in Analysis Service as follow:
 ## List of custom objects
 | ID          | icon     | Custom object type    | 
 | ------------|:--------:|:----------------------|
-| 2106007     |           |                      | 
+| TBD         |           | RESTEasy GET resource service | 
+| TBD         |           | RESTEasy PUT resource service | 
+| TBD         |           | RESTEasy POST resource service | 
+| TBD         |           | RESTEasy DELETE resource service | 
 
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
@@ -111,11 +120,13 @@ New quality rules will be visible in CAST Dashboards.
 
 <a name="rules"></a>
 ## List of quality rules
+
+no quality rule yet.
+
 | ID          | Quality Rule name                                                                                       | 
 | ------------|:--------------------------------------------------------------------------------------------------------|
-| 2106000     |                                                               |
-| 2106002     |                                                               |
-| 2106004     |                                                               |
+| XXXXXXX     |                                                               |
+
 
 
 <a name="knownissues"></a>
@@ -133,6 +144,6 @@ New quality rules will be visible in CAST Dashboards.
 # Extension versions Release Notes
 
 ## Version 1.0.0
-Initial public version. Package initialization.
+Initial public version, based on field prototype.
 
 

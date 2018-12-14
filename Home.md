@@ -18,8 +18,6 @@ The extension is published under GNU LGPL v3 open source license
    - [List of custom objects](#objects)
    - [List of links between custom objects](#links)
    - [Sample graphical view in Enlighten](#graphical)
-   - [List of quality rules](#rules)
-   - [List of quality rules - per technical criteria](#rulespertc)
 - [Known issues](#knownissues)
 - [Limitations and potential enhancements](#limitations)
 - [Release Notes](#releasenotes)
@@ -30,7 +28,7 @@ This extension adds support for a simple pattern of JBoss RESTEasy client applic
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your JEE application makes usage of JBoss REASTEasy client API. This extension will **analyze the java source files** and create Web service objects, that will be linked to REST Operation by the Web Service Linker, allowing end to end transaction identification.
+When your JEE application makes usage of JBoss REASTEasy client API. This extension will **analyze the java source files** and create Web service objects for call to the API `org.jboss.resteasy.client.ClientRequest.ClientRequest(p1,p2)`, that will be linked to REST Operation by the Web Service Linker, allowing end to end transaction identification.
 
 
 <a name="compatibility"></a>
@@ -100,45 +98,36 @@ Custom objects will be created in Analysis Service as follow:
 
 <a name="objects"></a>
 ## List of custom objects
-| ID          | icon     | Custom object type    | 
-| ------------|:--------:|:----------------------|
-| TBD         |           | RESTEasy GET resource service | 
-| TBD         |           | RESTEasy PUT resource service | 
-| TBD         |           | RESTEasy POST resource service | 
-| TBD         |           | RESTEasy DELETE resource service | 
+
+| ID          | icon     | Custom object type                 |  Comment              | 
+| ------------|:--------:|:-----------------------------------|:----------------------|
+| 2058010| <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.dojo.framework/master/CAST_HTML5_GetXMLHttpRequestService.ICO" width="32" height="32">        |RESTEasy GET resource service    | |
+| 2058012| <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.dojo.framework/master/CAST_HTML5_PostXMLHttpRequestService.ICO" width="32" height="32">         |RESTEasy POST resource service  | |
+| 2058011| <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.dojo.framework/master/CAST_HTML5_UpdateXMLHttpRequestService.ICO" width="32" height="32">         |RESTEasy PUT resource service | |
+| 2058013| <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.dojo.framework/master/CAST_HTML5_DeleteXMLHttpRequestService.ICO" width="32" height="32">         |RESTEasy DELETE resource service | |
+
 
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| calllink        | |  |                                             |
+| calllink        | Java method calling `org.jboss.resteasy.client.ClientRequest.ClientRequest`  | RESTEasy POST resource service |                               |
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
-
-
-New quality rules will be visible in CAST Dashboards.
-
-<a name="rules"></a>
-## List of quality rules
-
-no quality rule yet.
-
-| ID          | Quality Rule name                                                                                       | 
-| ------------|:--------------------------------------------------------------------------------------------------------|
-| XXXXXXX     |                                                               |
 
 
 
 <a name="knownissues"></a>
 # Known issues
 
-- none
+- only post operations are created.
 
 <a name="limitations"></a>
 # Limitations and potential enhancements
 
-- Support of annotations
-- Support of RESTEasy integration with Spring 
+- Support of all operations    
+- Support of annotations     
+- Support of RESTEasy integration with Spring     
 
 <a name="releasenotes"></a>
 # Extension versions Release Notes

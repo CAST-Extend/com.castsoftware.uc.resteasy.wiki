@@ -135,4 +135,5 @@ Custom objects will be created in Analysis Service as follow:
 ## Version 1.0.0
 Initial public version, based on field prototype.
 
-
+## Version 1.0.1
+Fixed issue in Metamodel file, reported by the field : thanks !
